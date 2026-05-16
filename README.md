@@ -97,4 +97,6 @@ En el repositorio pueden existir CSV de ejemplo (`equipos.csv`, `corredores.csv`
 
 ## Licencia y autor
 
-Indique aquí la licencia del proyecto y sus datos de contacto o enlaces a su portafolio profesional.
+Fabricio Quesada Araya.
+Correo: fabricioquesada27@gmail.com
+Github: FabriQA27
