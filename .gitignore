@@ -1,0 +1,95 @@
+# --- Maven / Java build ---
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Compiled & archives
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+.attach_pid*
+
+# Logs & temp
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+
+# --- IDEs ---
+# IntelliJ / IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# VS Code (local; allow optional shared snippets via negation if needed)
+.vscode/*
+!.vscode/extensions.json
+
+# --- OS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- Secrets, claves y entornos (patrones; revisar antes de forzar add) ---
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.p12
+*.jks
+*.keystore
+*.key
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+*secret*
+*Secret*
+*credentials*
+*credential*
+**/secrets/
+**/secret/
+google-services.json
+**/credentials.json
+**/application-*-local.properties
+**/application-local.yml
+**/application-local.yaml
+
+# --- Datos generados en raíz (opcional: descomenta si no quieres versionar CSV de salida) ---
+# /carreras.csv
+# /corredores.csv
+# /equipos.csv
