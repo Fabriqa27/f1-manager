@@ -89,8 +89,6 @@ src/test/java/io/github/fabriqa27/f1manager/   # Pruebas unitarias
 pom.xml
 ```
 
-El `groupId` Maven es `io.github.fabriqa27`, alineado con el usuario de GitHub **Fabriqa27** (el identificador en paquetes Java va en minúsculas: `fabriqa27`). Convención recomendada: [About supported package ecosystems](https://docs.github.com/en/packages/learn-github-packages/about-github-packages-supported-clients-and-formats).
-
 ## Datos de ejemplo
 
 En el repositorio pueden existir CSV de ejemplo (`equipos.csv`, `corredores.csv`, `carreras.csv`). La aplicación **no los importa** en la versión actual; solo los **exporta** al usar el programa.
